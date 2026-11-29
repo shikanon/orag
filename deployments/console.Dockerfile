@@ -5,7 +5,7 @@ RUN npm ci
 COPY console/ ./
 RUN npm run build
 
-FROM nginx:1.31.5-alpine@sha256:72ba65eb42c10344912a84ff42408db7d34f2feb642204570ab8fc5ffd29f1d3 AS console
+FROM nginx:1.31.10-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae AS console
 RUN apk upgrade --no-cache
 ARG VERSION=dev
 ARG COMMIT=unknown
